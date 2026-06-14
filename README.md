@@ -1,4 +1,4 @@
-# PostgreSQL 19 Beta 1 — Read Replica PoC
+# PostgreSQL 19 Beta -Read Replica, Manual Switchover, Manual Failover - PoC
 
 > **PostgreSQL 19 Beta 1** released **June 4, 2026** · Docker image `postgres:19beta1` · Not for production
 
