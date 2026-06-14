@@ -1,0 +1,1 @@
+# PostgreSQL-19-Beta-Read-Replica-Manual-Switchover-Manual-Failover-PoC
